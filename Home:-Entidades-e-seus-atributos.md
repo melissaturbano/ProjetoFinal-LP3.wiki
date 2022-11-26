@@ -34,7 +34,7 @@
 * Formação;
 * Duração.
 
-6. **Departamento ** 
+6. **Departamento** 
 * Id;
 * Nome;
 * Sigla;
