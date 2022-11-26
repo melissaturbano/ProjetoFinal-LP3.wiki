@@ -34,7 +34,10 @@
 * Formação;
 * Duração.
 
-6. ** ** 
-* 
-* 
-* 
+6. **Departamento ** 
+* Id;
+* Nome;
+* Sigla;
+* Descrição;
+* Bloco;
+* Contato.
