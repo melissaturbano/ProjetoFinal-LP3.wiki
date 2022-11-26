@@ -40,4 +40,5 @@
 * Sigla;
 * Descrição;
 * Bloco;
-* Contato.
+* Telefone;
+* E-mail.
